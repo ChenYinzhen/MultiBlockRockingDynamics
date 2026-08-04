@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Multi-Block Rocking Dynamics Solver"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Yinzhen
+  - family-names: Jia
+    given-names: Mingming
+  - family-names: Milani
+    given-names: Gabriele
+  - family-names: Lu
+    given-names: Dagang
+year: 2026
+license: MIT
+preferred-citation:
+  type: article
+  title: "Dynamics of Multi-Block Rocking Assemblies"
+  authors:
+    - family-names: Chen
+      given-names: Yinzhen
+    - family-names: Jia
+      given-names: Mingming
+    - family-names: Milani
+      given-names: Gabriele
+    - family-names: Lu
+      given-names: Dagang
+  journal: "Earthquake Engineering & Structural Dynamics"
+  year: 2026
+  doi: "10.1002/eqe.70196"
